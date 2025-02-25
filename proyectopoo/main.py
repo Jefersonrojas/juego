@@ -3,6 +3,8 @@ from proyectopoo.source.menu.menu import MainMenu, TipsScreen
 from proyectopoo.source.solitario.desde0 import Juego
 from proyectopoo.source.pelea.mi_pelea import JuegoPelea
 
+import utils.transport
+import utils.session
 def main():
     pygame.init()
     pantalla = pygame.display.set_mode((1000, 600))
